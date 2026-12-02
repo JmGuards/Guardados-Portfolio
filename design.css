@@ -250,25 +250,34 @@ h1, body > p {
     margin-bottom: 25px;
 }
 
-.btn {
-    display: inline-block;
-    padding: 14px 30px;
-    border-radius: 8px;
+.email_text {
+    position: relative;
+    color: white;
     text-decoration: none;
-    font-weight: bold;
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid white;
+    border-radius: 5px;
     transition: 0.3s;
 }
-
-.primary-btn {
-    background: #ffffff;
-    color: #000000;
+.email_text:hover {
+    background-color: white;
+    color: black;
 }
 
-.primary-btn:hover {
-    background: #bdbdbd;
-    transform: scale(1.05);
+.email_text:hover::after {
+    content: "jm.guardados@gmail.com";
+    position: absolute;
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    color: black;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
 }
-
 
 @media (max-width: 768px) {
 
