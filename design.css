@@ -4,7 +4,6 @@
     box-sizing: border-box;
     font-family:'Poppins', sans-serif;
     scroll-behavior: smooth;
-    letter-spacing: -0.7px;
 }
 body {
     background: linear-gradient(135deg, #2c2c2c, #535353, #808080,#929292);
@@ -17,10 +16,19 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
+    letter-spacing: -0.7px;
+}
+
+.title{
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 10px;
+    color:#38BDF8;
 }
 .navbar {
     display: flex;
     justify-content: center;
+    letter-spacing: 3px;
 }
 .nav_links {
     display: flex;
@@ -58,6 +66,7 @@ section {
     align-items: center;
     justify-content: space-between;
     gap: 50px;
+    letter-spacing: -1px;
 }
 
 .home_container {
@@ -67,6 +76,7 @@ section {
 .home_container h1 {
     font-size: 50px;
     margin-bottom: 5px;
+    
 }
 
 .home_container .first_name {
@@ -137,6 +147,7 @@ section {
 .section {
     padding: 90px 10%;
     text-align: center;
+    letter-spacing: -0.7px;
 }
 
 .section_title {
@@ -147,7 +158,7 @@ section {
 }
 
 .section_title span {
-    color: #c4fdfd;
+    color: #38BDF8;
 }
 
 
@@ -322,6 +333,12 @@ h1, body > p {
     opacity: 1;
     transform: translateY(0px);
     transition: visibility 0s, opacity 0.3s, transform 0.3s;
+    color: #00b3ff;
+    display: block;
+    padding: 10px 20px;
+    background-color: rgb(112, 112, 112);
+    border: 1px solid #00b3ff;
+    border-radius: 5px;
 }
 
 
