@@ -61,11 +61,28 @@ section {
 
 .home_container h1 {
     font-size: 48px;
-    margin-bottom: 10px;
+    margin-bottom: 20px;
 }
 
-.home_container h1 span {
+.home_container .first_name {
     color: #b5dddf;
+    cursor: pointer;
+}
+
+.home_container .last_name {
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: visibility 0s, opacity 0.3s, transform 0.3s;
+}
+
+.home_container .first_name:hover + .last_name {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0px);
+    transition: visibility 0s, opacity 0.3s, transform 0.3s;
+    color: #b5dddf;
+
 }
 
 .home_container h2 {
@@ -94,6 +111,7 @@ section {
     border-radius: 55%;
     padding: 5px;
     background: linear-gradient(135deg, #ffffff, #777777, #222222);
+    
 }
 
 .profile_pic img {
@@ -103,7 +121,13 @@ section {
     object-fit: cover;
 }
 
-
+.profile_pic:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+    border-color: #ffffff;
+    box-shadow: 0 0 20px rgb(151, 151, 151);
+    
+}
 
 .section {
     padding: 90px 10%;
@@ -161,7 +185,14 @@ section {
 .skill:hover {
     transform: translateY(-8px);
     border-color: #ffffff;
-    box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 20px rgb(151, 151, 151);
+}
+
+.skill ul li:hover{
+    transform: translateY(-8px);
+    border-color: #ffffff;
+    box-shadow: 0 0 20px rgb(151, 151, 151);
+    transition: 0.3s;
 }
 
 .skill h3 {
@@ -220,7 +251,15 @@ h1, body > p {
     width: 300px;
     max-width: 100%;
     height: auto;
+    padding: 5px;
     background: linear-gradient(135deg, #ffffff, #777777, #222222);
+}
+
+.Certificates_container img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+    background: linear-gradient(135deg, #222222, #777777, #ffffff);
+    
 }
 
 .back_button {
@@ -260,23 +299,44 @@ h1, body > p {
     border-radius: 5px;
     transition: 0.3s;
 }
+
+.email_acc{
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: visibility 0s, opacity 0.3s transform 0.3s;
+}
 .email_text:hover {
     background-color: white;
     color: black;
+    cursor: pointer;
 }
 
-.email_text:hover::after {
-    content: "jm.guardados@gmail.com";
-    position: absolute;
-    bottom: 130%;
-    left: 50%;
-    transform: translateX(-50%);
-    background: white;
-    color: black;
-    padding: 8px;
-    border-radius: 5px;
-    font-size: 12px;
-    white-space: nowrap;
+.email_text:hover + .email_acc {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0px);
+    transition: visibility 0s, opacity 0.3s, transform 0.3s;
+}
+
+
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #cfcfcf;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background-color: #555;
+    transform: translateY(-5px);
 }
 
 @media (max-width: 768px) {
